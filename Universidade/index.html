@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uepa - Home</title>
+
+    <link rel="stylesheet" href="estilo.css">
+
+</head>
+<body>
+    <header>
+        
+        <div id="navbar">
+            <nav>
+
+                <div id="logo">
+                    <h1>UEPA</h1>
+                </div>
+                <div class="hamburguer" onclick="toggleMenu()">
+                    ☰
+                </div>
+                <ul id="menu" class="nav-itens">
+                    <li><a href="">Home</a></li>
+                    <li><a href="">Sobre nos</a></li>
+                    <li><a href="">Cursos</a></li>
+                    <li><a href="">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <h1>Sobre a UEPA</h1>
+        <div class="sobre">
+            <h3>A Universidade de Ensino, Pesquisa e Aprendizado (UEPA) foi fundada em 1987, na cidade de Nova Esperança, com a missão de oferecer ensino de qualidade e promover a transformação social por meio da educação. <br><br>Ao longo dos anos, ampliou sua estrutura, tornando-se referência em pesquisa, inovação e sustentabilidade. Atualmente, conta com diversos campi, mais de 40 cursos de graduação e programas de pós-graduação, além de parcerias nacionais e internacionais.</h5>
+        </div>
+    </main>
+    <footer>
+
+    </footer>
+    <script>
+        function toggleMenu() {
+            document.getElementById("menu").classList.toggle("show")
+        }
+    </script>
+</body>
+</html>

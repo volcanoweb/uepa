@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    scroll-behavior: smooth;
+}
+
+header {
+    background: url(img/background.jpg) no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    height: calc(100vh - 70px);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+nav .nav-itens {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-itens a {
+    text-decoration: none;
+    padding: 0px 5px;
+    color: white;
+    font-weight: 700;
+}
+
+.nav-itens a:hover {
+    color: #ccc;
+    transition: 0.5s;
+}
+
+#logo h1 {
+    color: #fff;
+}
+
+.hamburguer {
+    display: none;
+    font-size: 24px;
+    color: #fff;
+    cursor: pointer;
+}
+
+main {
+    height: calc(100vh - 70px);
+    padding: 70px;
+}
+
+main h1 {
+    text-align: center;
+}
+
+main .sobre {
+    width: 75%;
+    height: 300px;
+    margin: 20px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    background-color: #fff;
+    color: rgb(66, 66, 66);
+    box-shadow: 2px 2px 7px rgba(0, 0, 0, 0.6);
+    padding: 20px;
+    text-align: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+@media screen and (max-width: 950px){
+    
+    nav .nav-itens {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        background-color: #444;
+        top: 60px;
+        right: 0;
+        width: 200px;
+    }
+
+    nav .nav-itens li {
+        padding: 10px;
+    }
+
+    nav .nav-itens.show {
+        display: flex;
+    }
+
+    .hamburguer {
+        display: block;
+    }
+    
+    main .sobre {
+        display: block;
+        margin: 0;
+        border-radius: none;
+        box-shadow: none;
+        text-align: justify;
+        width: auto;
+        height: auto;
+    }
+}
